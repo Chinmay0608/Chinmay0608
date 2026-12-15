@@ -1,4 +1,4 @@
-﻿# Chinmay Maheshwari
+# Chinmay Maheshwari
 
 **Final-year B.Tech Information Technology Student at JECRC, Jaipur**  
 **Aspiring Software Engineer & Backend Developer** — focused on **Java, Spring Boot, REST APIs, and the MERN Stack**.
@@ -84,7 +84,6 @@ High-concurrency event-driven order processing engine designed to prevent invent
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Chinmay0608&theme=tokyonight&hide_border=true" alt="Chinmay0608 Contribution Streak" height="165" />
 </p>
-
 
 ---
 
