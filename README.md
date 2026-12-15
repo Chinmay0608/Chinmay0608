@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/hero-banner.svg" alt="Chinmay Maheshwari — Software Engineer | Backend Developer" width="100%" />
 
-  <br /><br />
+  <br />
 
   <p>
     <img src="https://img.shields.io/badge/Java-0f172a?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java" />
@@ -14,21 +14,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/Chinmay0608" title="GitHub">
-      <img src="assets/icons/github.svg" width="32" height="32" alt="GitHub" />
-    </a>
-    &nbsp;&nbsp;
-    <a href="https://www.linkedin.com/in/chinmay8064" title="LinkedIn">
-      <img src="assets/icons/linkedin.svg" width="32" height="32" alt="LinkedIn" />
-    </a>
-    &nbsp;&nbsp;
-    <a href="https://leetcode.com/u/Chinmay0608" title="LeetCode">
-      <img src="assets/icons/leetcode.svg" width="32" height="32" alt="LeetCode" />
-    </a>
-    &nbsp;&nbsp;
-    <a href="mailto:chinmaymaheshwari.it27@gmail.com" title="Email">
-      <img src="assets/icons/email.svg" width="32" height="32" alt="Email" />
-    </a>
+    <a href="https://github.com/Chinmay0608" title="GitHub"><img src="assets/icons/github.svg" width="32" height="32" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/chinmay8064" title="LinkedIn"><img src="assets/icons/linkedin.svg" width="32" height="32" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/Chinmay0608" title="LeetCode"><img src="assets/icons/leetcode.svg" width="32" height="32" alt="LeetCode" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:chinmaymaheshwari.it27@gmail.com" title="Email"><img src="assets/icons/email.svg" width="32" height="32" alt="Email" /></a>
   </p>
 </div>
 
