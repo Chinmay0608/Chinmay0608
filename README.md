@@ -22,28 +22,13 @@
 
 <h2 align="center">About Me</h2>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Education &amp; Internship</strong><br />
-      <sub>Final-year <strong>B.Tech Information Technology</strong> student at <strong>JECRC, Jaipur</strong> and <strong>Full Stack Developer Intern</strong> at <strong>Yinolite Solution</strong>.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Engineering Focus</strong><br />
-      <sub>Designing production-oriented backend services, distributed concurrency &amp; idempotent workflows, secure REST APIs, and AI-enabled full-stack apps.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Problem Solving</strong><br />
-      <sub><strong>580 unique DSA problems solved</strong> on <a href="https://leetcode.com/u/Chinmay0608">LeetCode</a> (274 Easy · 263 Medium · 43 Hard; 542 in Java) with structured NeetCode practice.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Open Source</strong><br />
-      <sub>Active contributor with <strong>3 merged PRs</strong> in <a href="https://github.com/appsmithorg/appsmith"><code>appsmithorg/appsmith</code></a> and <strong>1 open PR</strong> in <a href="https://github.com/mozarkai/optics-framework"><code>mozarkai/optics-framework</code></a>.</sub>
-    </td>
-  </tr>
-</table>
+> **Education & Internship** — Final-year **B.Tech Information Technology** student at **JECRC, Jaipur** and **Full Stack Developer Intern** at **Yinolite Solution**.
+>
+> **Engineering Focus** — Designing production-oriented backend services, distributed concurrency & idempotent workflows, secure REST APIs, and AI-enabled full-stack apps.
+>
+> **Problem Solving** — **580 unique DSA problems solved** on [LeetCode](https://leetcode.com/u/Chinmay0608) (**274 Easy · 263 Medium · 43 Hard**; 542 in Java) with structured NeetCode practice.
+>
+> **Open Source** — Active contributor with **3 merged PRs** in [`appsmithorg/appsmith`](https://github.com/appsmithorg/appsmith) and **1 open PR** in [`mozarkai/optics-framework`](https://github.com/mozarkai/optics-framework).
 
 ---
 
@@ -101,116 +86,126 @@
 
 <h2 align="center">Featured Projects</h2>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Chinmay0608/HireLens">
-        <img src="assets/hirelens-preview.png" alt="HireLens 7-Agent Final Hiring Analysis UI" width="100%" />
-      </a>
-      <h3><a href="https://github.com/Chinmay0608/HireLens">HireLens</a></h3>
-      <p>Multi-agent AI platform that analyzes resumes, identifies rejection factors, and generates evidence-grounded improvements.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java_21-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java 21" />
-        <img src="https://img.shields.io/badge/Spring_Boot_3.5-161b22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 3.5" />
-        <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/React_19-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-      </p>
-      <ul>
-        <li>7 AI reviewer agents + grounded Resume Fixer with PDF/DOCX export</li>
-        <li>Structural ATS scoring, live SSE streaming &amp; Bucket4j rate limits</li>
-      </ul>
-      <p><strong><a href="https://github.com/Chinmay0608/HireLens">Repository ↗</a></strong></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Chinmay0608/job-portal-system">
-        <img src="assets/skillbridge-preview.png" alt="SkillBridge Job Listings Dashboard" width="100%" />
-      </a>
-      <h3><a href="https://github.com/Chinmay0608/job-portal-system">SkillBridge</a></h3>
-      <p>Full-stack MERN recruitment platform connecting candidates and recruiters through job discovery and application workflows.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React_19-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-        <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express_5-161b22?style=flat-square&logo=express&logoColor=white" alt="Express 5" />
-        <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" />
-      </p>
-      <ul>
-        <li>Role-based Candidate, Recruiter &amp; Admin portals with ATS tracking</li>
-        <li>Redis caching/rate limits, BullMQ email queues &amp; Cloudinary resumes</li>
-      </ul>
-      <p><strong><a href="https://github.com/Chinmay0608/job-portal-system">Repository ↗</a></strong> &nbsp;·&nbsp; <strong><a href="https://job-portal-system-alpha.vercel.app">Live Demo ↗</a></strong></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Chinmay0608/MindVault">
-        <img src="assets/mindvault-preview.png" alt="MindVault Journal Dashboard UI" width="100%" />
-      </a>
-      <h3><a href="https://github.com/Chinmay0608/MindVault">MindVault</a></h3>
-      <p>AI-powered journaling platform with asynchronous sentiment analysis, mood trend analytics, and streak tracking.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java_17-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java 17" />
-        <img src="https://img.shields.io/badge/Spring_Boot_3-161b22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 3" />
-        <img src="https://img.shields.io/badge/Kafka-161b22?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
-        <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/React_19-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-      </p>
-      <ul>
-        <li>Async Kafka sentiment pipeline (Gemini Flash + local lexicon fallback)</li>
-        <li>JWT auth, Redis caching, mood trend charts &amp; streak tracking</li>
-      </ul>
-      <p><strong><a href="https://github.com/Chinmay0608/MindVault">Repository ↗</a></strong></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Chinmay0608/distributed-order-processing">
-        <img src="assets/distributed-order-preview.png" alt="Distributed Order Processing System Architecture" width="100%" />
-      </a>
-      <h3><a href="https://github.com/Chinmay0608/distributed-order-processing">Distributed Order Processing System</a></h3>
-      <p>Event-driven order processing engine designed for inventory consistency, idempotency, and asynchronous fulfillment.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java_17-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java 17" />
-        <img src="https://img.shields.io/badge/Spring_Boot_3-161b22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 3" />
-        <img src="https://img.shields.io/badge/Kafka-161b22?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
-        <img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" />
-        <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-      </p>
-      <ul>
-        <li>Redisson distributed locks &amp; SHA-256 idempotent order intake</li>
-        <li>Kafka payment/shipping workers with saga stock compensation</li>
-      </ul>
-      <p><strong><a href="https://github.com/Chinmay0608/distributed-order-processing">Repository ↗</a></strong></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Chinmay0608/HireLens"><img src="assets/hirelens-preview.png" alt="HireLens 7-Agent Final Hiring Analysis UI" width="620" /></a>
+</p>
+
+<h3><a href="https://github.com/Chinmay0608/HireLens">HireLens</a></h3>
+
+<p>Multi-agent AI platform that analyzes resumes, identifies rejection factors, and generates evidence-grounded improvements.</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Java_21-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring_Boot_3.5-161b22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 3.5" />
+  <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/React_19-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+</p>
+
+<ul>
+  <li>7 AI reviewer agents + grounded Resume Fixer with PDF/DOCX export</li>
+  <li>Structural ATS scoring, live SSE streaming &amp; Bucket4j rate limits</li>
+</ul>
+
+<p><strong><a href="https://github.com/Chinmay0608/HireLens">Repository →</a></strong></p>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/Chinmay0608/job-portal-system"><img src="assets/skillbridge-preview.png" alt="SkillBridge Job Listings Dashboard" width="620" /></a>
+</p>
+
+<h3><a href="https://github.com/Chinmay0608/job-portal-system">SkillBridge</a></h3>
+
+<p>Full-stack MERN recruitment platform connecting candidates and recruiters through job discovery and application workflows.</p>
+
+<p>
+  <img src="https://img.shields.io/badge/React_19-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express_5-161b22?style=flat-square&logo=express&logoColor=white" alt="Express 5" />
+  <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" />
+</p>
+
+<ul>
+  <li>Role-based Candidate, Recruiter &amp; Admin portals with ATS tracking</li>
+  <li>Redis caching/rate limits, BullMQ email queues &amp; Cloudinary resumes</li>
+</ul>
+
+<p><strong><a href="https://github.com/Chinmay0608/job-portal-system">Repository →</a></strong> &nbsp;·&nbsp; <strong><a href="https://job-portal-system-alpha.vercel.app">Live Demo →</a></strong></p>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/Chinmay0608/MindVault"><img src="assets/mindvault-preview.png" alt="MindVault Journal Dashboard UI" width="620" /></a>
+</p>
+
+<h3><a href="https://github.com/Chinmay0608/MindVault">MindVault</a></h3>
+
+<p>AI-powered journaling platform with asynchronous sentiment analysis, mood trend analytics, and streak tracking.</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Java_17-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java 17" />
+  <img src="https://img.shields.io/badge/Spring_Boot_3-161b22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 3" />
+  <img src="https://img.shields.io/badge/Kafka-161b22?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+  <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/React_19-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+</p>
+
+<ul>
+  <li>Async Kafka sentiment pipeline (Gemini Flash + local lexicon fallback)</li>
+  <li>JWT auth, Redis caching, mood trend charts &amp; streak tracking</li>
+</ul>
+
+<p><strong><a href="https://github.com/Chinmay0608/MindVault">Repository →</a></strong></p>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/Chinmay0608/distributed-order-processing"><img src="assets/distributed-order-preview.png" alt="Distributed Order Processing System Architecture" width="620" /></a>
+</p>
+
+<h3><a href="https://github.com/Chinmay0608/distributed-order-processing">Distributed Order Processing System</a></h3>
+
+<p>Event-driven order processing engine designed for inventory consistency, idempotency, and asynchronous fulfillment.</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Java_17-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java 17" />
+  <img src="https://img.shields.io/badge/Spring_Boot_3-161b22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 3" />
+  <img src="https://img.shields.io/badge/Kafka-161b22?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+  <img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" />
+  <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+</p>
+
+<ul>
+  <li>Redisson distributed locks &amp; SHA-256 idempotent order intake</li>
+  <li>Kafka payment/shipping workers with saga stock compensation</li>
+</ul>
+
+<p><strong><a href="https://github.com/Chinmay0608/distributed-order-processing">Repository →</a></strong></p>
 
 ---
 
 <h2 align="center">Open Source Contributions</h2>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <p>
-        <strong><a href="https://github.com/appsmithorg/appsmith">appsmithorg/appsmith</a></strong><br />
-        <img src="https://img.shields.io/badge/Status-3_Merged_PRs-8957e5?style=flat-square&logo=github&logoColor=white" alt="3 Merged PRs" />
-      </p>
-      <ul>
-        <li><a href="https://github.com/appsmithorg/appsmith/pull/42648"><code>#42648</code></a> Allow single-character usernames in Git SSH URL validation</li>
-        <li><a href="https://github.com/appsmithorg/appsmith/pull/42252"><code>#42252</code></a> Show numeric keypad on mobile for currency and numeric inputs</li>
-        <li><a href="https://github.com/appsmithorg/appsmith/pull/42250"><code>#42250</code></a> Fix cut-off corners when button group has single button</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <p>
-        <strong><a href="https://github.com/mozarkai/optics-framework">mozarkai/optics-framework</a></strong><br />
-        <img src="https://img.shields.io/badge/Status-1_Open_PR-238636?style=flat-square&logo=github&logoColor=white" alt="1 Open PR" />
-      </p>
-      <ul>
-        <li><a href="https://github.com/mozarkai/optics-framework/pull/1979"><code>#1979</code></a> Decouple locator service from FastAPI and expose checks on SDK, Robot Framework, and live</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<p>
+  <strong><a href="https://github.com/appsmithorg/appsmith">appsmithorg/appsmith</a></strong> &nbsp;
+  <img src="https://img.shields.io/badge/Status-3_Merged_PRs-8957e5?style=flat-square&logo=github&logoColor=white" alt="3 Merged PRs" />
+</p>
+
+<ul>
+  <li><a href="https://github.com/appsmithorg/appsmith/pull/42648"><code>#42648</code></a> Allow single-character usernames in Git SSH URL validation</li>
+  <li><a href="https://github.com/appsmithorg/appsmith/pull/42252"><code>#42252</code></a> Show numeric keypad on mobile for currency and numeric inputs</li>
+  <li><a href="https://github.com/appsmithorg/appsmith/pull/42250"><code>#42250</code></a> Fix cut-off corners when button group has single button</li>
+</ul>
+
+<p>
+  <strong><a href="https://github.com/mozarkai/optics-framework">mozarkai/optics-framework</a></strong> &nbsp;
+  <img src="https://img.shields.io/badge/Status-1_Open_PR-238636?style=flat-square&logo=github&logoColor=white" alt="1 Open PR" />
+</p>
+
+<ul>
+  <li><a href="https://github.com/mozarkai/optics-framework/pull/1979"><code>#1979</code></a> Decouple locator service from FastAPI and expose checks on SDK, Robot Framework, and live</li>
+</ul>
 
 ---
 
