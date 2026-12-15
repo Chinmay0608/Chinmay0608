@@ -18,7 +18,7 @@
       <img src="https://img.shields.io/badge/LinkedIn-chinmay8064-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn Profile" />
     </a>
     <a href="https://leetcode.com/u/Chinmay0608">
-      <img src="https://img.shields.io/badge/LeetCode-500%2B_Solved-161b22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode Profile" />
+      <img src="https://img.shields.io/badge/LeetCode-580_Solved-161b22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode Profile" />
     </a>
     <a href="mailto:chinmaymaheshwari.it27@gmail.com">
       <img src="https://img.shields.io/badge/Email-Contact_Me-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Chinmay Maheshwari" />
@@ -34,7 +34,7 @@
   <tr>
     <td width="50%" valign="top">
       <strong>Education &amp; Internship</strong><br />
-      <sub>Final-year <strong>B.Tech Information Technology</strong> student at <strong>JECRC, Jaipur</strong> and <strong>Software Development Intern</strong> at <strong>Yinolite Solution</strong>.</sub>
+      <sub>Final-year <strong>B.Tech Information Technology</strong> student at <strong>JECRC, Jaipur</strong> and <strong>Full Stack Developer Intern</strong> at <strong>Yinolite Solution</strong>.</sub>
     </td>
     <td width="50%" valign="top">
       <strong>Engineering Focus</strong><br />
@@ -44,7 +44,7 @@
   <tr>
     <td width="50%" valign="top">
       <strong>Problem Solving</strong><br />
-      <sub><strong>500+ DSA problems solved</strong> in Java on <a href="https://leetcode.com/u/Chinmay0608">LeetCode</a> across Easy, Medium, and Hard with structured NeetCode practice.</sub>
+      <sub><strong>580 unique DSA problems solved</strong> on <a href="https://leetcode.com/u/Chinmay0608">LeetCode</a> (274 Easy · 263 Medium · 43 Hard; 542 in Java) with structured NeetCode practice.</sub>
     </td>
     <td width="50%" valign="top">
       <strong>Open Source</strong><br />
