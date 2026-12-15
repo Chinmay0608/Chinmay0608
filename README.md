@@ -32,23 +32,27 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Chinmay0608/HireLens">
+        <img src="assets/hirelens-preview.png" alt="HireLens 7-Agent Final Hiring Analysis UI" width="100%" />
+      </a>
       <h3><a href="https://github.com/Chinmay0608/HireLens">HireLens</a></h3>
       <p>Multi-agent AI platform that analyzes resumes, identifies rejection factors, and generates evidence-grounded improvements.</p>
       <p>
         <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
         <img src="https://img.shields.io/badge/Spring_Boot_3.5-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" alt="Spring Boot 3.5" />
-        <img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring AI" />
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
         <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
       </p>
       <ul>
-        <li>7 AI reviewer personas + grounded Resume Fixer (PDF/DOCX export)</li>
-        <li>Deterministic structural ATS scoring &amp; live SSE progress stream</li>
-        <li>HS256 JWT auth, Bucket4j rate limits &amp; daily AI quotas</li>
+        <li>7 AI reviewer agents + grounded Resume Fixer with PDF/DOCX export</li>
+        <li>Structural ATS scoring, live SSE streaming &amp; Bucket4j rate limits</li>
       </ul>
       <p><strong><a href="https://github.com/Chinmay0608/HireLens">Repository ↗</a></strong></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Chinmay0608/job-portal-system">
+        <img src="assets/skillbridge-preview.png" alt="SkillBridge Job Listings Dashboard" width="100%" />
+      </a>
       <h3><a href="https://github.com/Chinmay0608/job-portal-system">SkillBridge</a></h3>
       <p>Full-stack MERN recruitment platform connecting candidates and recruiters through job discovery and application workflows.</p>
       <p>
@@ -60,8 +64,7 @@
       </p>
       <ul>
         <li>Role-based Candidate, Recruiter &amp; Admin portals with ATS tracking</li>
-        <li>Redis caching &amp; rate limiting with BullMQ async email queues</li>
-        <li>JWT + Firebase Google OAuth &amp; Cloudinary resume storage</li>
+        <li>Redis caching/rate limits, BullMQ email queues &amp; Cloudinary resumes</li>
       </ul>
       <p><strong><a href="https://github.com/Chinmay0608/job-portal-system">Repository ↗</a></strong> &nbsp;·&nbsp; <strong><a href="https://job-portal-system-alpha.vercel.app">Live Demo ↗</a></strong></p>
     </td>
@@ -69,7 +72,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Chinmay0608/MindVault">
-        <img src="https://raw.githubusercontent.com/Chinmay0608/portfolio/main/mindvault-preview.png" alt="MindVault UI Preview" width="100%" />
+        <img src="assets/mindvault-preview.png" alt="MindVault Journal Dashboard UI" width="100%" />
       </a>
       <h3><a href="https://github.com/Chinmay0608/MindVault">MindVault</a></h3>
       <p>AI-powered journaling platform with asynchronous sentiment analysis, mood trend analytics, and streak tracking.</p>
@@ -81,15 +84,14 @@
         <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
       </p>
       <ul>
-        <li>Async Kafka pipeline with Gemini Flash AI &amp; local lexicon fallback</li>
-        <li>JWT authentication, RBAC &amp; Redis caching</li>
-        <li>Weekly mood trend charts &amp; journaling streak analytics</li>
+        <li>Async Kafka sentiment pipeline (Gemini Flash + local lexicon fallback)</li>
+        <li>JWT auth, Redis caching, mood trend charts &amp; streak tracking</li>
       </ul>
       <p><strong><a href="https://github.com/Chinmay0608/MindVault">Repository ↗</a></strong></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Chinmay0608/distributed-order-processing">
-        <img src="https://raw.githubusercontent.com/Chinmay0608/distributed-order-processing/main/frontend/public/preview-distributed-order-processing.png" alt="Distributed Order Processing Architecture Preview" width="100%" />
+        <img src="assets/distributed-order-preview.png" alt="Distributed Order Processing System Architecture" width="100%" />
       </a>
       <h3><a href="https://github.com/Chinmay0608/distributed-order-processing">Distributed Order Processing System</a></h3>
       <p>Event-driven order processing engine designed for inventory consistency, idempotency, and asynchronous fulfillment.</p>
@@ -101,9 +103,8 @@
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
       </p>
       <ul>
-        <li>Redisson distributed locks &amp; atomic MongoDB stock updates</li>
-        <li>SHA-256 payload fingerprinting for idempotent order intake</li>
-        <li>Kafka payment/shipping workers &amp; saga stock compensation</li>
+        <li>Redisson distributed locks &amp; SHA-256 idempotent order intake</li>
+        <li>Kafka payment/shipping workers with saga stock compensation</li>
       </ul>
       <p><strong><a href="https://github.com/Chinmay0608/distributed-order-processing">Repository ↗</a></strong></p>
     </td>
