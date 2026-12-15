@@ -29,37 +29,86 @@
 
 ## Featured Projects
 
-### 1. [HireLens](https://github.com/Chinmay0608/HireLens)
-Multi-agent AI resume rejection analyzer and application suite built around independent reviewer personas, evidence-grounded resume fixes, and deterministic structural ATS analysis.
-- **Tech Stack:** Java 21 (Virtual Threads), Spring Boot 3.5, Spring Security (HS256 JWT), Spring AI (Gemini), MongoDB Atlas, Bucket4j, React 19, Vite, Tailwind CSS, Docker Compose, Nginx
-- **Key Features:**
-  - 7 independent AI reviewer agents plus an evidence-grounded Resume Fixer synthesizer with PDF/DOCX export
-  - Per-user rate limiting, daily AI quotas, concurrency safeguards, and SSE live progress streaming
-  - Full application tracking workspace (eligibility evaluation, answer bank, outreach drafting, and audit log)
-
-### 2. [SkillBridge (`job-portal-system`)](https://github.com/Chinmay0608/job-portal-system) · [Live Demo](https://job-portal-system-alpha.vercel.app)
-Full-stack MERN job portal connecting Candidates, Recruiters, and Administrators with multi-source job aggregation and cloud-backed workflows.
-- **Tech Stack:** MongoDB, Express.js 5, React 19, Node.js, Redis, BullMQ, JWT, Firebase Auth (Google OAuth), Cloudinary, Vercel
-- **Key Features:**
-  - Role-based access control for Candidates, Recruiters, and Admins with recruiter applicant tracking
-  - Redis caching and rate limiting paired with BullMQ async email queues and Cloudinary signed resume uploads
-  - Multi-source job sync (Adzuna, Workday) and voice career coaching support
-
-### 3. [MindVault](https://github.com/Chinmay0608/MindVault)
-AI-powered personal journal management platform with asynchronous sentiment analysis, mood trend analytics, and streak tracking.
-- **Tech Stack:** Java 17, Spring Boot 3, Spring Security (JWT), Apache Kafka, Redis, MongoDB, React 19, Vite, Tailwind CSS, Recharts
-- **Key Features:**
-  - JWT-authenticated journal CRUD, tag filtering, and keyword search with USER/ADMIN roles
-  - Non-blocking Apache Kafka event pipeline analyzing entries via Google Gemini Flash API with a local lexicon fallback
-  - Redis caching, weekly mood trend analytics endpoints, and journaling streak tracking
-
-### 4. [Distributed Order Processing System](https://github.com/Chinmay0608/distributed-order-processing)
-High-concurrency event-driven order processing engine designed to prevent inventory overselling and orchestrate asynchronous fulfillment.
-- **Tech Stack:** Java 17, Spring Boot 3, Apache Kafka, Redis (Redisson), MongoDB, React, Vite, Docker Compose
-- **Key Features:**
-  - Redisson distributed inventory locks combined with atomic MongoDB conditional stock updates
-  - SHA-256 request payload fingerprinting for idempotent order intake
-  - Asynchronous Kafka payment/shipping workers, transactional saga stock compensation, and a React telemetry UI
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Chinmay0608/HireLens">HireLens</a></h3>
+      <p>Multi-agent AI platform that analyzes resumes, identifies rejection factors, and generates evidence-grounded improvements.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
+        <img src="https://img.shields.io/badge/Spring_Boot_3.5-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" alt="Spring Boot 3.5" />
+        <img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring AI" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
+      </p>
+      <ul>
+        <li>7 AI reviewer personas + grounded Resume Fixer (PDF/DOCX export)</li>
+        <li>Deterministic structural ATS scoring &amp; live SSE progress stream</li>
+        <li>HS256 JWT auth, Bucket4j rate limits &amp; daily AI quotas</li>
+      </ul>
+      <p><strong><a href="https://github.com/Chinmay0608/HireLens">Repository ↗</a></strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Chinmay0608/job-portal-system">SkillBridge</a></h3>
+      <p>Full-stack MERN recruitment platform connecting candidates and recruiters through job discovery and application workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white" alt="Express 5" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+      </p>
+      <ul>
+        <li>Role-based Candidate, Recruiter &amp; Admin portals with ATS tracking</li>
+        <li>Redis caching &amp; rate limiting with BullMQ async email queues</li>
+        <li>JWT + Firebase Google OAuth &amp; Cloudinary resume storage</li>
+      </ul>
+      <p><strong><a href="https://github.com/Chinmay0608/job-portal-system">Repository ↗</a></strong> &nbsp;·&nbsp; <strong><a href="https://job-portal-system-alpha.vercel.app">Live Demo ↗</a></strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Chinmay0608/MindVault">
+        <img src="https://raw.githubusercontent.com/Chinmay0608/portfolio/main/mindvault-preview.png" alt="MindVault UI Preview" width="100%" />
+      </a>
+      <h3><a href="https://github.com/Chinmay0608/MindVault">MindVault</a></h3>
+      <p>AI-powered journaling platform with asynchronous sentiment analysis, mood trend analytics, and streak tracking.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17" />
+        <img src="https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" alt="Spring Boot 3" />
+        <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
+      </p>
+      <ul>
+        <li>Async Kafka pipeline with Gemini Flash AI &amp; local lexicon fallback</li>
+        <li>JWT authentication, RBAC &amp; Redis caching</li>
+        <li>Weekly mood trend charts &amp; journaling streak analytics</li>
+      </ul>
+      <p><strong><a href="https://github.com/Chinmay0608/MindVault">Repository ↗</a></strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Chinmay0608/distributed-order-processing">
+        <img src="https://raw.githubusercontent.com/Chinmay0608/distributed-order-processing/main/frontend/public/preview-distributed-order-processing.png" alt="Distributed Order Processing Architecture Preview" width="100%" />
+      </a>
+      <h3><a href="https://github.com/Chinmay0608/distributed-order-processing">Distributed Order Processing System</a></h3>
+      <p>Event-driven order processing engine designed for inventory consistency, idempotency, and asynchronous fulfillment.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17" />
+        <img src="https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" alt="Spring Boot 3" />
+        <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      </p>
+      <ul>
+        <li>Redisson distributed locks &amp; atomic MongoDB stock updates</li>
+        <li>SHA-256 payload fingerprinting for idempotent order intake</li>
+        <li>Kafka payment/shipping workers &amp; saga stock compensation</li>
+      </ul>
+      <p><strong><a href="https://github.com/Chinmay0608/distributed-order-processing">Repository ↗</a></strong></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
