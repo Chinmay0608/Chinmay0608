@@ -1,70 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Chinmay Maheshwari - Software Engineer and Backend Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="156" viewBox="0 0 1000 156" role="img" aria-label="Chinmay Maheshwari — Software Engineer | Backend Developer">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1120" />
-      <stop offset="55%" stop-color="#0d1117" />
-      <stop offset="100%" stop-color="#111827" />
-    </linearGradient>
-    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="50%" stop-color="#6366f1" />
-      <stop offset="100%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#3b82f6" />
     </linearGradient>
-    <radialGradient id="glowBlue" cx="78%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="glowIndigo" cx="15%" cy="85%" r="42%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.11" />
-      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
-    </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.8" opacity="0.45" />
-    </pattern>
-    <clipPath id="cardClip">
-      <rect x="1" y="1" width="1198" height="298" rx="18" />
+    <clipPath id="clip">
+      <rect x="1" y="1" width="998" height="154" rx="14" />
     </clipPath>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <rect width="1200" height="300" fill="url(#bgGrad)" />
-    <rect width="1200" height="300" fill="url(#grid)" />
-    <rect width="1200" height="300" fill="url(#glowBlue)" />
-    <rect width="1200" height="300" fill="url(#glowIndigo)" />
-    <rect x="0" y="0" width="1200" height="3.5" fill="url(#topAccent)" />
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="156" fill="#0d1117" />
+    <rect x="0" y="0" width="1000" height="2.5" fill="url(#accent)" />
   </g>
+  <rect x="1" y="1" width="998" height="154" rx="14" fill="none" stroke="#1e293b" stroke-width="1" />
 
-  <rect x="1" y="1" width="1198" height="298" rx="18" fill="none" stroke="#1e293b" stroke-width="1.5" />
-
-  <!-- Left Content -->
-  <rect x="56" y="42" width="328" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
-  <circle cx="74" cy="56" r="4.5" fill="#10b981" />
-  <text x="88" y="60" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8">SOFTWARE ENGINEER · BACKEND DEVELOPER</text>
-
-  <text x="56" y="124" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Chinmay Maheshwari</text>
-
-  <text x="56" y="162" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600">Java · Spring Boot · REST APIs · MERN Stack</text>
-
-  <text x="56" y="202" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Building scalable backend services, distributed architectures,</text>
-  <text x="56" y="224" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">and AI-integrated full-stack web applications.</text>
-
-  <text x="56" y="262" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500"><tspan fill="#38bdf8">●</tspan><tspan fill="#cbd5e1"> B.Tech IT, JECRC Jaipur</tspan><tspan fill="#475569">  ·  </tspan><tspan fill="#6366f1">●</tspan><tspan fill="#cbd5e1"> Open Source Contributor</tspan><tspan fill="#475569">  ·  </tspan><tspan fill="#10b981">●</tspan><tspan fill="#cbd5e1"> 580 LeetCode Solved</tspan></text>
-
-  <!-- Right Minimal Code Window -->
-  <rect x="694" y="34" width="450" height="232" rx="14" fill="#0d1117" stroke="#1e293b" stroke-width="1.5" />
-  <path d="M 695 48 A 13 13 0 0 1 708 35 L 1130 35 A 13 13 0 0 1 1143 48 L 1143 70 L 695 70 Z" fill="#111827" />
-  <line x1="694" y1="70" x2="1144" y2="70" stroke="#1e293b" stroke-width="1" />
-
-  <circle cx="716" cy="52" r="5" fill="#ef4444" opacity="0.85" />
-  <circle cx="734" cy="52" r="5" fill="#f59e0b" opacity="0.85" />
-  <circle cx="752" cy="52" r="5" fill="#10b981" opacity="0.85" />
-  <text x="774" y="56" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">EngineerProfile.java</text>
-
-  <text x="716" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13"><tspan fill="#c084fc">public record</tspan><tspan fill="#38bdf8"> Engineer</tspan><tspan fill="#94a3b8">(</tspan></text>
-  <text x="716" y="128" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13"><tspan fill="#94a3b8">  String </tspan><tspan fill="#e2e8f0">focus</tspan><tspan fill="#94a3b8">,    </tspan><tspan fill="#64748b">// Backend &amp; APIs</tspan></text>
-  <text x="716" y="154" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13"><tspan fill="#94a3b8">  String </tspan><tspan fill="#e2e8f0">intern</tspan><tspan fill="#94a3b8">,   </tspan><tspan fill="#64748b">// Yinolite Solution</tspan></text>
-  <text x="716" y="180" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13"><tspan fill="#94a3b8">  List&lt;String&gt; </tspan><tspan fill="#e2e8f0">stack</tspan></text>
-  <text x="716" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13"><tspan fill="#94a3b8">) {</tspan></text>
-  <text x="716" y="232" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13"><tspan fill="#64748b">  // </tspan><tspan fill="#34d399">[Java, Spring Boot, Kafka, Redis, MERN]</tspan></text>
-  <text x="716" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13"><tspan fill="#94a3b8">}</tspan></text>
+  <text x="500" y="72" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.6">Chinmay Maheshwari</text>
+  <text x="500" y="108" text-anchor="middle" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0.3">Software Engineer | Backend Developer</text>
+  <rect x="468" y="128" width="64" height="2" rx="1" fill="url(#accent)" opacity="0.7" />
 </svg>

@@ -1,27 +1,33 @@
 <div align="center">
-  <a href="https://github.com/Chinmay0608">
-    <img src="assets/hero-banner.svg" alt="Chinmay Maheshwari — Software Engineer | Backend Developer" width="100%" />
-  </a>
+  <img src="assets/hero-banner.svg" alt="Chinmay Maheshwari — Software Engineer | Backend Developer" width="100%" />
 
   <br /><br />
 
   <p>
-    <strong>Software Engineer | Backend Developer</strong> building reliable REST APIs, distributed backend systems, and full-stack applications with <strong>Java, Spring Boot, and MERN</strong>.<br />
-    <sub>Open to Software Engineering &amp; Backend Developer roles</sub>
+    <img src="https://img.shields.io/badge/Java-0f172a?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/Spring_Boot-0f172a?style=flat-square&logo=springboot&logoColor=38BDF8" alt="Spring Boot" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/MERN-0f172a?style=flat-square&logo=mongodb&logoColor=38BDF8" alt="MERN" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/REST_APIs-0f172a?style=flat-square&logo=openapiinitiative&logoColor=38BDF8" alt="REST APIs" />
   </p>
 
   <p>
-    <a href="https://github.com/Chinmay0608">
-      <img src="https://img.shields.io/badge/GitHub-Chinmay0608-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+    <a href="https://github.com/Chinmay0608" title="GitHub">
+      <img src="assets/icons/github.svg" width="32" height="32" alt="GitHub" />
     </a>
-    <a href="https://www.linkedin.com/in/chinmay8064">
-      <img src="https://img.shields.io/badge/LinkedIn-chinmay8064-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn Profile" />
+    &nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/chinmay8064" title="LinkedIn">
+      <img src="assets/icons/linkedin.svg" width="32" height="32" alt="LinkedIn" />
     </a>
-    <a href="https://leetcode.com/u/Chinmay0608">
-      <img src="https://img.shields.io/badge/LeetCode-580_Solved-161b22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode Profile" />
+    &nbsp;&nbsp;
+    <a href="https://leetcode.com/u/Chinmay0608" title="LeetCode">
+      <img src="assets/icons/leetcode.svg" width="32" height="32" alt="LeetCode" />
     </a>
-    <a href="mailto:chinmaymaheshwari.it27@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact_Me-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Chinmay Maheshwari" />
+    &nbsp;&nbsp;
+    <a href="mailto:chinmaymaheshwari.it27@gmail.com" title="Email">
+      <img src="assets/icons/email.svg" width="32" height="32" alt="Email" />
     </a>
   </p>
 </div>
